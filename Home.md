@@ -12,7 +12,6 @@ Dies ist die Version 1.00, also es fehlen noch ein paar Dinge...
 Das/Die SmartLock(S) werden automatisch angelegt und lassen sich schalten.
 
 ToDo's
-- SmartLock Statusabfrage aktualisieren
 - Konfigurationsdaten abfragen und bei Fehlern abfangen
 - Benachrichtigungen erstellen 
 
