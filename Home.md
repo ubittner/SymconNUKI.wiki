@@ -1,3 +1,3 @@
 Welcome to the SymconNUKI wiki!
 
-Use the read.md for further information
+Use the README.md for further information.
